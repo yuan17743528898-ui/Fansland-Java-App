@@ -1,6 +1,8 @@
 {
-  "versionCode": 27010100,
-  "versionName": "1.6new",
-  "apkUrl": "https://ezlink.cc/c/i4wdef",
-  "note": "Fansland 1.6new 更新"
+  "version": "1.6new",
+  "version_code": 27010123,
+  "note": "点击进入下载页，选最上面的 FansLand_1.6new_27010123.apk 下载安装。",
+  "force": false,
+  "announcement": "已更新至 1.6new，欢迎体验。",
+  "announcement_id": "20270101a"
 }
